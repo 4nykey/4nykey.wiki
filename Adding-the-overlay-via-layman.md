@@ -4,17 +4,15 @@
   * [Read Up](http://layman.sourceforge.net) on its configuration and usage
 
 # Adding the repo
-  * use this quickie command line:
-```
-  layman -fo https://raw.github.com/4nykey/overlay/master/4nykey.xml -a 4nykey
-```
+  * use this quickie command line:  
+`layman -fo https://raw.github.com/4nykey/overlay/master/4nykey.xml -a 4nykey`
 
   * or install it with `layman -a 4nykey`, but first
-    * either put [4nykey.xml](https://github.com/4nykey/overlay/blob/master/4nykey.xml) to _/etc/layman/overlays/_, f.e. 
+    * either put [4nykey.xml](../../../overlay/blob/master/4nykey.xml) to _/etc/layman/overlays/_:  
 `wget -P /etc/layman/overlays/ https://raw.github.com/4nykey/overlay/master/4nykey.xml`
 
-    * or modify '_overlays_' section of _/etc/layman/layman.cfg_, so it looks like this:
+    * or modify '_overlays_' section of _/etc/layman/layman.cfg_, so it looks like this:  
 ```
-      overlays  : http://www.gentoo.org/proj/en/overlays/repositories.xml
-                  https://raw.github.com/4nykey/overlay/master/4nykey.xml
+    overlays  : http://www.gentoo.org/proj/en/overlays/repositories.xml
+                https://raw.github.com/4nykey/overlay/master/4nykey.xml
 ```
