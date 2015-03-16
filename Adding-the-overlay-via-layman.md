@@ -1,11 +1,9 @@
-# Adding the overlay via layman
-
-## Preparation
+# Preparation
 
   * Emerge _app-portage/layman_, make sure '_git_' use flag is set.
   * [Read Up](http://layman.sourceforge.net) on its configuration and usage
 
-## Adding the repo
+# Adding the repo
   * use this quickie command line:
 ```
   layman -fo https://raw.github.com/4nykey/overlay/master/4nykey.xml -a 4nykey
