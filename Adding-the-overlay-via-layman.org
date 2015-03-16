@@ -1,0 +1,21 @@
+* Adding the overlay via layman
+
+** Preparation
+
+  - Emerge /app-portage/layman/, make sure '/git/' use flag is set.
+  - [[http://layman.sourceforge.net][Read up]] on its configuration and usage
+
+** Examples
+
+*** Adding the repo
+  - =layman --overlays=http://overlay.4nykey.googlecode.com/git/4nykey.xml --fetch --add 4nykey=
+  - or put 4nykey.xml to =/etc/layman/overlays/= i.e.
+  =wget --directory-prefix=/etc/layman/overlays/ http://overlay.4nykey.googlecode.com/git/4nykey.xml=
+
+*** Staying in sync
+In the unlikely event of xml file being changed remotely, modify '/overlays/' section of =/etc/layman/layman.cfg=, so it looks like
+#+BEGIN_EXAMPLE 
+overlays  : http://www.gentoo.org/proj/en/overlays/repositories.xml
+            http://overlay.4nykey.googlecode.com/git/4nykey.xml
+#+END_EXAMPLE
+to stay in sync.
