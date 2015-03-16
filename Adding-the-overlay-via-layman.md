@@ -13,7 +13,7 @@
 
   * or install it with `layman -a 4nykey`, but first
     * either put [4nykey.xml](https://github.com/4nykey/overlay/blob/master/4nykey.xml) to _/etc/layman/overlays/_, f.e. 
-`wget -P /etc/layman/overlays/ https://raw.githubusercontent.com/4nykey/overlay/master/4nykey.xml`
+`wget -P /etc/layman/overlays/ https://raw.github.com/4nykey/overlay/master/4nykey.xml`
 
     * or modify '_overlays_' section of _/etc/layman/layman.cfg_, so it looks like this:
 ```
